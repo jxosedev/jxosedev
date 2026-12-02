@@ -16,51 +16,51 @@
       <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
     </mask>
     
-    <rect mask="url(#rect-mask)" x="0" y="0" width="97.45" height="8" fill="#f1e05a" />
-    <rect mask="url(#rect-mask)" x="97.45" y="0" width="43.37" height="8" fill="#e34c26" />
-    <rect mask="url(#rect-mask)" x="140.82" y="0" width="40.92" height="8" fill="#563d7c" />
-    <rect mask="url(#rect-mask)" x="181.74" y="0" width="27.15" height="8" fill="#3178c6" />
-    <rect mask="url(#rect-mask)" x="208.89" y="0" width="17.87" height="8" fill="#8b8b8b" />
-    <rect mask="url(#rect-mask)" x="226.76" y="0" width="15.70" height="8" fill="#b07219" />
-    <rect mask="url(#rect-mask)" x="242.46" y="0" width="6.97" height="8" fill="#3572A5" />
-    <rect mask="url(#rect-mask)" x="249.43" y="0" width=".42" height="8" fill="#8b8b8b" />
+    <rect mask="url(#rect-mask)" x="0" y="0" width="98.10" height="8" fill="#f1e05a" />
+    <rect mask="url(#rect-mask)" x="98.10" y="0" width="42.10" height="8" fill="#e34c26" />
+    <rect mask="url(#rect-mask)" x="140.20" y="0" width="40.05" height="8" fill="#563d7c" />
+    <rect mask="url(#rect-mask)" x="180.25" y="0" width="26.60" height="8" fill="#3178c6" />
+    <rect mask="url(#rect-mask)" x="206.85" y="0" width="20.42" height="8" fill="#8b8b8b" />
+    <rect mask="url(#rect-mask)" x="227.27" y="0" width="15.37" height="8" fill="#b07219" />
+    <rect mask="url(#rect-mask)" x="242.64" y="0" width="6.82" height="8" fill="#3572A5" />
+    <rect mask="url(#rect-mask)" x="249.46" y="0" width=".42" height="8" fill="#8b8b8b" />
   </g>
   <g transform="translate(25, 80)">
     
     <g transform="translate(0, 0)"><g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-      <text class="lang-name" x="15" y="10">JavaScript 38.98%</text>
+      <text class="lang-name" x="15" y="10">JavaScript 39.24%</text>
     </g>
     </g>
     <g transform="translate(0, 25)"><g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
-      <text class="lang-name" x="15" y="10">HTML 17.35%</text>
+      <text class="lang-name" x="15" y="10">HTML 16.84%</text>
     </g>
     </g>
     <g transform="translate(0, 50)"><g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#563d7c" />
-      <text class="lang-name" x="15" y="10">CSS 16.37%</text>
+      <text class="lang-name" x="15" y="10">CSS 16.02%</text>
     </g>
     </g>
     <g transform="translate(0, 75)"><g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
-      <text class="lang-name" x="15" y="10">TypeScript 10.86%</text>
+      <text class="lang-name" x="15" y="10">TypeScript 10.64%</text>
     </g>
     </g>
     
     <g transform="translate(150, 0)"><g class="stagger" style="animation-delay: 1050ms">
       <circle cx="5" cy="6" r="5" fill="#8b8b8b" />
-      <text class="lang-name" x="15" y="10">PLpgSQL 7.15%</text>
+      <text class="lang-name" x="15" y="10">PLpgSQL 8.17%</text>
     </g>
     </g>
     <g transform="translate(150, 25)"><g class="stagger" style="animation-delay: 1200ms">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
-      <text class="lang-name" x="15" y="10">Java 6.28%</text>
+      <text class="lang-name" x="15" y="10">Java 6.15%</text>
     </g>
     </g>
     <g transform="translate(150, 50)"><g class="stagger" style="animation-delay: 1350ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
-      <text class="lang-name" x="15" y="10">Python 2.79%</text>
+      <text class="lang-name" x="15" y="10">Python 2.73%</text>
     </g>
     </g>
     <g transform="translate(150, 75)"><g class="stagger" style="animation-delay: 1500ms">
